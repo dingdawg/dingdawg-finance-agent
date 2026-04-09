@@ -1,0 +1,57 @@
+{
+  "name": "dingdawg-finance-agent",
+  "mcpName": "io.github.dingdawg/dingdawg-finance-agent",
+  "version": "2.0.7",
+  "description": "Financial analysis that learns your reporting patterns. Forecasting, audit prep, regulatory checks \u2014 accuracy compounds with usage.",
+  "main": "dist/index.js",
+  "bin": {
+    "dingdawg-finance-agent": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "prepublishOnly": "bash ../../ip-gate.sh ./dist"
+  },
+  "keywords": [
+    "mcp",
+    "ai-finance",
+    "financial-analysis",
+    "budget-forecast",
+    "compliance",
+    "sox",
+    "gaap",
+    "ifrs",
+    "aml",
+    "expense-tracking",
+    "risk-assessment",
+    "governance",
+    "dingdawg",
+    "claude-code",
+    "cursor",
+    "ai-agent"
+  ],
+  "author": "Innovative Systems Global <support@dingdawg.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dingdawg/dingdawg-finance-agent"
+  },
+  "homepage": "https://dingdawg.com/marketplace/finance-agent",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
